@@ -1,28 +1,28 @@
 # Solaire Swing Selector — SHADOW
 
-Generated: 2026-11-29T17:54:26.134374+00:00
+Generated: 2026-11-30T00:21:09.215089+00:00
 Version: SWING_SELECTOR_V1_FROZEN_2026-10-08_R2
 No orders, no alerts, no Decision Layer changes.
 
 | Rank | Market | Score | Status | 3d | 7d | 14d | RS BTC 7d | Dist EMA50 | News mod |
 |---:|---|---:|---|---:|---:|---:|---:|---:|---:|
-| 1 | PARTI-EUR | 88.06 | HUMAN_REVIEW | 14.98% | 8.16% | 18.10% | 9.82% | 13.71% | +0.00 |
-| 2 | ACT-EUR | 84.15 | HUMAN_REVIEW | 4.31% | 7.91% | 5.60% | 9.57% | 1.89% | +0.00 |
-| 3 | AVA-EUR | 83.13 | PREWATCH_PERSISTENCE_REQUIRED | 20.62% | 24.51% | 12.55% | 26.17% | 1.00% | +0.00 |
-| 4 | YB-EUR | 82.82 | HUMAN_REVIEW | 19.52% | 19.12% | 46.94% | 20.78% | 6.22% | +0.00 |
-| 5 | LUNA-EUR | 81.06 | HUMAN_REVIEW | 0.88% | 16.89% | 29.45% | 18.54% | 5.69% | +0.00 |
-| 6 | INX-EUR | 80.60 | HUMAN_REVIEW | -0.75% | 34.61% | 24.21% | 36.27% | 0.79% | +0.00 |
-| 7 | VVV-EUR | 80.27 | HUMAN_REVIEW | 0.19% | -1.21% | 29.08% | 0.45% | 13.66% | +0.00 |
-| 8 | VSN-EUR | 79.54 | HUMAN_REVIEW | 2.18% | 8.34% | 4.06% | 10.00% | -4.69% | +0.00 |
-| 9 | DBR-EUR | 79.02 | HUMAN_REVIEW | -2.26% | 7.59% | 11.02% | 9.25% | -1.32% | +0.00 |
-| 10 | LISTA-EUR | 79.02 | HUMAN_REVIEW | 20.64% | 24.68% | 42.41% | 26.34% | 21.26% | +0.00 |
-| 11 | MOODENG-EUR | 79.00 | PERSISTENT_TOP20 | 0.62% | 14.39% | 4.97% | 16.04% | -10.67% | +0.00 |
-| 12 | BABY-EUR | 78.36 | PERSISTENT_TOP20 | 3.88% | 23.76% | 13.26% | 25.41% | -6.29% | +0.00 |
-| 13 | CATI-EUR | 77.99 | PERSISTENT_TOP20 | 4.10% | 12.53% | 10.54% | 14.19% | -9.67% | +0.00 |
-| 14 | WIF-EUR | 77.62 | PERSISTENT_TOP20 | 1.24% | 14.11% | 3.42% | 15.76% | -12.95% | +0.00 |
-| 15 | XTZ-EUR | 76.05 | PREWATCH_PERSISTENCE_REQUIRED | 2.42% | 8.38% | 5.01% | 10.03% | -6.56% | +0.00 |
-| 16 | LIGHTER-EUR | 75.64 | PREWATCH_PERSISTENCE_REQUIRED | 14.60% | 19.42% | 1.18% | 21.07% | -5.48% | +0.00 |
-| 17 | SENT-EUR | 75.00 | PERSISTENT_TOP20 | 19.02% | 30.86% | 52.98% | 32.51% | 30.05% | +0.00 |
-| 18 | YGG-EUR | 74.90 | PREWATCH_PERSISTENCE_REQUIRED | 0.03% | 2.98% | 9.80% | 4.63% | -5.37% | +0.00 |
-| 19 | W-EUR | 74.85 | PREWATCH_PERSISTENCE_REQUIRED | 4.14% | 9.93% | 7.67% | 11.58% | -10.67% | +0.00 |
-| 20 | LTC-EUR | 74.35 | PERSISTENT_TOP20 | 1.50% | 10.57% | -1.91% | 12.23% | -9.95% | +0.00 |
+| 1 | PARTI-EUR | 88.07 | HUMAN_REVIEW | 12.09% | 5.45% | 15.14% | 8.24% | 10.99% | +0.00 |
+| 2 | ACT-EUR | 87.62 | HUMAN_REVIEW | 5.90% | 9.55% | 7.20% | 12.34% | 3.38% | +0.00 |
+| 3 | SENT-EUR | 86.15 | HUMAN_REVIEW | 12.79% | 24.00% | 44.97% | 26.80% | 23.57% | +0.00 |
+| 4 | INX-EUR | 83.07 | HUMAN_REVIEW | 2.14% | 38.52% | 27.82% | 41.31% | 3.60% | +0.00 |
+| 5 | VSN-EUR | 83.00 | HUMAN_REVIEW | 3.26% | 9.48% | 5.16% | 12.28% | -3.72% | +0.00 |
+| 6 | LUNA-EUR | 81.35 | HUMAN_REVIEW | -0.69% | 15.06% | 27.43% | 17.85% | 4.10% | +0.00 |
+| 7 | RUNE-EUR | 80.03 | PREWATCH_PERSISTENCE_REQUIRED | 0.93% | 11.10% | 8.31% | 13.90% | -1.23% | +0.00 |
+| 8 | AVA-EUR | 79.73 | HUMAN_REVIEW | 24.42% | 28.43% | 16.10% | 31.22% | 4.05% | +0.00 |
+| 9 | YGG-EUR | 79.55 | HUMAN_REVIEW | 1.48% | 4.46% | 11.38% | 7.26% | -4.05% | +0.00 |
+| 10 | LISTA-EUR | 78.98 | HUMAN_REVIEW | 19.04% | 23.03% | 40.52% | 25.83% | 19.73% | +0.00 |
+| 11 | YB-EUR | 78.88 | PERSISTENT_TOP20 | 24.29% | 23.87% | 52.80% | 26.66% | 10.27% | +0.00 |
+| 12 | DBR-EUR | 78.83 | PERSISTENT_TOP20 | -2.86% | 6.94% | 10.34% | 9.73% | -1.90% | +0.00 |
+| 13 | GOAT-EUR | 78.57 | PREWATCH_PERSISTENCE_REQUIRED | 4.38% | 13.96% | 8.38% | 16.75% | -6.67% | +0.00 |
+| 14 | JUP-EUR | 76.09 | PREWATCH_PERSISTENCE_REQUIRED | 4.23% | 10.42% | -7.10% | 13.21% | -3.38% | +0.00 |
+| 15 | LIGHTER-EUR | 75.56 | PERSISTENT_TOP20 | 13.12% | 17.87% | -0.13% | 20.66% | -6.66% | +0.00 |
+| 16 | MOODENG-EUR | 75.52 | PERSISTENT_TOP20 | -1.60% | 11.87% | 2.66% | 14.66% | -12.57% | +0.00 |
+| 17 | SXT-EUR | 74.74 | PREWATCH_PERSISTENCE_REQUIRED | 2.52% | 5.98% | -2.14% | 8.78% | -0.75% | +0.00 |
+| 18 | WIF-EUR | 74.49 | PERSISTENT_TOP20 | -0.59% | 12.04% | 1.54% | 14.83% | -14.47% | +0.00 |
+| 19 | BABY-EUR | 73.98 | PERSISTENT_TOP20 | 0.37% | 19.57% | 9.43% | 22.36% | -9.35% | +0.00 |
+| 20 | CT-EUR | 72.98 | PREWATCH_PERSISTENCE_REQUIRED | 0.14% | 3.27% | 24.45% | 6.06% | -25.27% | +0.00 |
