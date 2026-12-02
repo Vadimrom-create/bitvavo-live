@@ -1,8 +1,8 @@
 # Audit qualité des données Bitvavo
 
-Scan : 2026-12-01T23:54:28.099543+00:00 (20261201T235223Z-a2ea33ae)
-Univers : 424 | strategy-grade : 424 | rejetés : 0
-5m valides : 424 | 15m valides : 424 | deux intervalles valides : 424
+Scan : 2026-12-02T18:54:03.132188+00:00 (20261202T185142Z-874634e6)
+Univers : 422 | strategy-grade : 422 | rejetés : 0
+5m valides : 422 | 15m valides : 422 | deux intervalles valides : 422
 
 ## Causes de rejet globales
 
