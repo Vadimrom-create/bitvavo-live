@@ -1,6 +1,6 @@
 # Audit qualité des données Bitvavo
 
-Scan : 2026-12-03T20:09:36.880800+00:00 (20261203T200725Z-aff160dc)
+Scan : 2026-12-04T10:22:51.437458+00:00 (20261204T102049Z-4ce47b39)
 Univers : 420 | strategy-grade : 420 | rejetés : 0
 5m valides : 420 | 15m valides : 420 | deux intervalles valides : 420
 
